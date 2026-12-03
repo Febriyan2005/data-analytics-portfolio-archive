@@ -1,0 +1,15 @@
+# Tableau temporary/lock files & local extracts
+~*.twbr
+*.twbr
+*.hyper
+TableauTemp/
+
+# Excel lock & temporary recovery files
+~$*
+*.tmp
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
